@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ivq-1",
+    "source": "Amazon CS PDF",
+    "level": "B2",
+    "qNl": "Een klant belt boos omdat zijn pakket volgens de tracking is bezorgd, maar hij heeft niets ontvangen. Wat is de juiste eerste stap volgens de de-escalatieformule?",
+    "qEg": "عميل بيتصل غاضب لأن التتبع كاتب إن الطرد اتسلم، بس هو مستلمش حاجة. إيه الخطوة الأولى الصح حسب معادلة تهدئة العميل؟",
+    "options": [
+      "Direct zeggen dat de bezorger nooit fouten maakt",
+      "De frustratie erkennen, excuses aanbieden, uitleggen wat je gaat doen en een tijdsbestek geven",
+      "De klant meteen doorverbinden zonder verificatie",
+      "Vragen om het wachtwoord van zijn Amazon-account"
+    ],
+    "correct": 1,
+    "explainNl": "De vaste formule is: 1. erkennen (acknowledge), 2. excuses aanbieden, 3. zeggen wat je gaat doen, 4. een tijdsbestek geven.",
+    "explainEg": "المعادلة الثابتة: تعترف بمشاعره، تعتذر، تشرح هتعمل إيه، وتديله وقت محدد."
+  },
+  {
+    "id": "ivq-2",
+    "source": "Amazon CS PDF",
+    "level": "B2",
+    "qNl": "Een klant meldt verdachte bestellingen op zijn account en vraagt: 'Moet ik u mijn wachtwoord geven?' Wat is het enige juiste antwoord?",
+    "qEg": "عميل بيبلغ عن أوردرات مشبوهة على حسابه وبيسأل: 'لازم أديك الباسورد بتاعي؟' إيه الرد الوحيد الصح؟",
+    "options": [
+      "Ja, geef het wachtwoord zodat ik het sneller kan oplossen",
+      "Stuur uw wachtwoord per e-mail",
+      "Nee, deel uw wachtwoord nooit met iemand, ook niet met ons. Wijzig het zelf en zet tweestapsverificatie aan",
+      "Geef alleen de eerste vier letters van uw wachtwoord"
+    ],
+    "correct": 2,
+    "explainNl": "Om veiligheidsredenen vraagt een klantenservicemedewerker nooit om een wachtwoord of pincode.",
+    "explainEg": "لأسباب أمنية، موظف خدمة العملاء عمره ما بيطلب الباسورد أو الرقم السري أبداً."
+  },
+  {
+    "id": "ivq-3",
+    "source": "Lyca Mobile PDF",
+    "level": "B1",
+    "qNl": "Een klant is in Spanje en heeft al twee dagen geen mobiel internet, terwijl zijn bundel gewoon geldig is. Wat controleer je als eerste?",
+    "qEg": "عميل في إسبانيا ومعندوش نت موبايل بقاله يومين، رغم إن باقته شغالة. إيه أول حاجة تتأكد منها؟",
+    "options": [
+      "Of de klant een nieuwe simkaart wil kopen",
+      "Of dataroaming aan staat en daarna eventueel de telefoon herstarten en handmatig een netwerk kiezen",
+      "Of de klant zijn PUK-code nog weet",
+      "Of zijn huisadres klopt"
+    ],
+    "correct": 1,
+    "explainNl": "In het buitenland staat dataroaming vaak uit. Na aanzetten helpt herstarten en handmatig een netwerk kiezen.",
+    "explainEg": "بره هولندا غالباً الـ roaming بيبقى مقفول. تشغله + ترستر التليفون + تختار شبكة يدوي."
+  },
+  {
+    "id": "ivq-4",
+    "source": "Lyca Mobile PDF",
+    "level": "B2",
+    "qNl": "De simkaart van een klant is geblokkeerd na drie foute PIN-pogingen. Welke belangrijke waarschuwing geef je samen met de PUK-code?",
+    "qEg": "شريحة عميل اتقفلت بعد 3 محاولات PIN غلط. إيه التحذير المهم اللي تقولهوله مع كود الـ PUK؟",
+    "options": [
+      "Na tien foute PUK-pogingen wordt de simkaart definitief geblokkeerd",
+      "U moet uw telefoon weggooien na één fout",
+      "De PUK-code werkt alleen in het weekend",
+      "Deel de PUK-code met uw buren"
+    ],
+    "correct": 0,
+    "explainNl": "Na verificatie geef je de PUK-code en waarschuw je altijd dat de simkaart na tien foute pogingen definitief geblokkeerd wordt.",
+    "explainEg": "بعد التحقق تديه الـ PUK وتحذره إن بعد 10 محاولات غلط الشريحة بتتوقف نهائياً."
+  },
+  {
+    "id": "ivq-5",
+    "source": "Dutch HR PDF",
+    "level": "C1",
+    "qNl": "Tijdens een sollicitatiegesprek vraagt HR: 'Waar ziet u zichzelf over vijf jaar?' Wat is strategisch het sterkste antwoord?",
+    "qEg": "في مقابلة HR سألوك: 'شايف نفسك فين بعد 5 سنين؟' إيه أقوى إجابة استراتيجية؟",
+    "options": [
+      "Ik wil binnen een jaar vertrekken naar een ander land",
+      "Ik zie mezelf binnen dit bedrijf groeien, bijvoorbeeld in een senior of teamleiderrol, omdat ik wil investeren in een langdurige samenwerking",
+      "Dat maakt mij eigenlijk niet zoveel uit",
+      "Ik wil graag uw baan overnemen"
+    ],
+    "correct": 1,
+    "explainNl": "Bedrijven investeren in training en willen loyale medewerkers die binnen het bedrijf willen doorgroeien.",
+    "explainEg": "الشركات بتستثمر في التدريب وبتفضل موظف مخلص عايز يكبر جوه نفس الشركة."
+  },
+  {
+    "id": "ivq-6",
+    "source": "Lyca Mobile PDF",
+    "level": "B1",
+    "qNl": "Een klant kan wel bellen, maar heeft geen mobiel internet in Nederland. Mobiele data staat aan en vliegtuigmodus hielp niet. Wat check je daarna?",
+    "qEg": "عميل بيعرف يتصل بس معندوش نت في هولندا، والبيانات شغالة ووضع الطيران منفعش. تشيك إيه بعدها؟",
+    "options": [
+      "De APN-instellingen (Toegangspuntnamen)",
+      "De kleur van het toestel",
+      "De belminuten",
+      "Het wachtwoord van WhatsApp"
+    ],
+    "correct": 0,
+    "explainNl": "Als mobiele data aan staat en vliegtuigmodus niet werkt, ontbreken vaak de APN-instellingen (Toegangspuntnamen).",
+    "explainEg": "لما الداتا شغالة ووضع الطيران منفعش، غالباً إعدادات الـ APN فاضية فتبعتله رسالة الإعدادات."
+  },
+  {
+    "id": "ivq-7",
+    "source": "Dutch HR PDF",
+    "level": "B2",
+    "qNl": "Wat doe je tijdens een interview als de recruiter een vraag stelt die je niet helemaal begrijpt?",
+    "qEg": "تعمل إيه في الإنترفيو لو الـ HR سأل سؤال مفهمتوش بالكامل؟",
+    "options": [
+      "Zwijgen tot de recruiter doorgaat",
+      "Een willekeurig antwoord geven en hopen dat het klopt",
+      "Beleefd vragen: 'Kunt u de vraag herhalen of anders formuleren, alstublieft?'",
+      "Direct overschakelen naar het Engels zonder toestemming"
+    ],
+    "correct": 2,
+    "explainNl": "Eerlijk en beleefd om herhaling vragen toont professionaliteit en goede communicatie — nooit doen alsof je het begrijpt.",
+    "explainEg": "اطلب الإعادة بأدب — ده بيبين احترافية ومصداقية، وعمرك ما تعمل نفسك فاهم وإنت مش فاهم."
+  },
+  {
+    "id": "ivq-8",
+    "source": "Amazon CS PDF",
+    "level": "B2",
+    "qNl": "Bij het beantwoorden van de vraag 'Vertel over een moeilijke klant', welke structuur verwacht Amazon meestal?",
+    "qEg": "لما تجاوب على سؤال 'احكي عن موقف صعب مع عميل'، إيه التركيبة اللي شركات زي Amazon بتتوقعها؟",
+    "options": [
+      "Alleen zeggen dat de klant ongelijk had",
+      "De STAR-methode: Situatie, Taak, Actie, Resultaat",
+      "Een lang algemeen verhaal zonder concreet voorbeeld",
+      "De vraag terugstellen aan HR"
+    ],
+    "correct": 1,
+    "explainNl": "Concrete voorbeelden met de STAR-structuur (Situatie, Taak, Actie, Resultaat) maken je antwoord overtuigend en meetbaar.",
+    "explainEg": "طريقة STAR (موقف ← مهمة ← خطوة عملية ← نتيجة) بتخلي إجابتك مقنعة ومحترفة."
+  },
+  {
+    "id": "ivq-9",
+    "source": "50 Interview Qs",
+    "level": "B2",
+    "qNl": "Hoe bespreek je jouw zwakke punt het slimst tijdens een Nederlands HR-gesprek?",
+    "qEg": "إزاي تتكلم عن نقطة ضعفك بأذكى طريقة في مقابلة HR هولندية؟",
+    "options": [
+      "Zeggen dat je helemaal geen zwakke punten hebt",
+      "Een echt verbeterpunt noemen én meteen uitleggen welke concrete stappen je zet om het te verbeteren",
+      "Zeggen dat je altijd te laat komt",
+      "De schuld geven aan je vorige manager"
+    ],
+    "correct": 1,
+    "explainNl": "Zelfreflectie werkt sterk: wees eerlijk over een verbeterpunt en laat zien hoe je er actief aan werkt.",
+    "explainEg": "خليك صريح في نقطة حقيقية وبيّن فوراً إنت بتعمل إيه عملياً عشان تحسّنها."
+  },
+  {
+    "id": "ivq-10",
+    "source": "Lyca Mobile PDF",
+    "level": "C1",
+    "qNl": "Een klant belt voor de derde keer en eist een leidinggevende. Wat zeg je als je hem doorverbindt?",
+    "qEg": "عميل بيتصل لتالت مرة ومصمم يكلم مدير. تقول إيه وإنت بتحوّله؟",
+    "options": [
+      "Succes ermee, u moet het hele verhaal opnieuw vertellen",
+      "Ik verbind u graag door met mijn teamleider. Ik geef alle informatie door, zodat u niets opnieuw hoeft uit te leggen",
+      "Mijn manager heeft geen tijd voor klachten",
+      "Bel morgen maar terug"
+    ],
+    "correct": 1,
+    "explainNl": "Een warme overdracht (warm transfer) voorkomt dat de klant nog bozer wordt en toont eigenaarschap.",
+    "explainEg": "التحويل الدافي (Warm Transfer) — بلّغ المدير بكل التفاصيل عشان العميل ميضطرش يعيد كلامه."
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "accounts": {
+    "amazon": {
+      "label": "Amazon NL — Customer Service",
+      "questions": [
+        {
+          "tag": "الترحيب والتعارف",
+          "nl": "Goedemorgen {NAME}, welkom bij Amazon klantenservice! Kunt u zichzelf kort voorstellen?",
+          "eg": "صباح الخير {NAME}، أهلاً بيك في خدمة عملاء أمازون! ممكن تعرّفنا بنفسك بسرعة؟",
+          "model": "Ik heb ervaring in de klantenservice en ik leer al actief Nederlands. Ik help graag klanten rustig en gestructureerd met hun bestellingen en vragen.",
+          "keywords": [
+            "ervaring",
+            "klantenservice",
+            "nederlands",
+            "helpen",
+            "leer"
+          ]
+        },
+        {
+          "tag": "دافع التقديم",
+          "nl": "Waarom wilt u specifiek bij Amazon klantenservice werken?",
+          "eg": "ليه عايز تشتغل تحديداً في خدمة عملاء أمازون؟",
+          "model": "Ik ken de werkwijze van Amazon al en ik werk graag in een internationaal team waar klanttevredenheid altijd op nummer één staat.",
+          "keywords": [
+            "amazon",
+            "team",
+            "klant",
+            "probleem",
+            "internationaal"
+          ]
+        },
+        {
+          "tag": "معادلة التهدئة",
+          "nl": "Een klant is erg boos omdat zijn pakket als bezorgd staat, maar hij heeft niets ontvangen. Hoe reageert u?",
+          "eg": "عميل غاضب جداً لأن التتبع كاتب اتسلم بس هو مستلمش حاجة. هتتصرف إزاي؟",
+          "model": "Ik blijf rustig en laat de klant uitpraten. Ik erken zijn frustratie, bied excuses aan, vraag het bestelnummer ter verificatie en start een onderzoek met een duidelijk tijdsbestek.",
+          "keywords": [
+            "rustig",
+            "begrijp",
+            "frustratie",
+            "spijt",
+            "excuses",
+            "bestelnummer",
+            "verificatie",
+            "onderzoek"
+          ]
+        },
+        {
+          "tag": "أمن الحسابات",
+          "nl": "Wat doet u als een klant vraagt of hij zijn wachtwoord aan u moet geven?",
+          "eg": "تعمل إيه لو عميل سألك لو لازم يديك الباسورد بتاعه؟",
+          "model": "Ik zeg direct dat ik nooit om een wachtwoord vraag. De klant mag zijn wachtwoord nooit delen en ik adviseer tweestapsverificatie aan te zetten.",
+          "keywords": [
+            "nooit",
+            "wachtwoord",
+            "delen",
+            "wijzigen",
+            "tweestapsverificatie",
+            "veilig"
+          ]
+        },
+        {
+          "tag": "المواقف الصعبة",
+          "nl": "Wat doet u als u het antwoord op een klantvraag niet weet?",
+          "eg": "تعمل إيه لو معرفتش إجابة سؤال عميل؟",
+          "model": "Ik zeg eerlijk dat ik het even ga uitzoeken. Ik kijk in het systeem of vraag een collega, en ik geef nooit een verkeerd antwoord.",
+          "keywords": [
+            "eerlijk",
+            "uitzoeken",
+            "systeem",
+            "collega",
+            "nooit",
+            "verkeerd"
+          ]
+        },
+        {
+          "tag": "المرونة والختام",
+          "nl": "Bent u flexibel met avond- en weekenddiensten? En heeft u nog vragen voor ons?",
+          "eg": "عندك مرونة في شيفتات بالليل والويك إند؟ وعندك أي أسئلة لينا؟",
+          "model": "Ja, ik ben flexibel met diensten. Ik heb nog één vraag: hoe ziet de training voor nieuwe medewerkers eruit?",
+          "keywords": [
+            "ja",
+            "flexibel",
+            "diensten",
+            "training",
+            "vraag"
+          ]
+        }
+      ]
+    }
+  }
+}
